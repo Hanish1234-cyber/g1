@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="pa">
+<head>
+<meta charset="UTF-8">
+<title>Gurneet ❤️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:linear-gradient(to bottom,#0b0c2a,#000);
+    overflow-x:hidden;
+    color:#fff;
+}
+
+/* ===== SHOOTING STARS BACKGROUND ===== */
+.shooting-star{
+    position:fixed;
+    width:150px;
+    height:2px;
+    background:linear-gradient(90deg,white,transparent);
+    animation:shoot 4s linear infinite;
+    opacity:0.9;
+    z-index:-2;
+}
+@keyframes shoot{
+    0%{transform:translateX(0) translateY(0); opacity:1;}
+    100%{transform:translateX(-800px) translateY(800px); opacity:0;}
+}
+
+/* ===== FLOATING HEARTS ===== */
+.heart{
+    position:fixed;
+    bottom:-20px;
+    color:rgba(255,105,180,0.85);
+    animation:floatUp 10s linear infinite;
+    z-index:-1;
+}
+@keyframes floatUp{
+    0%{transform:translateY(0) scale(1); opacity:1;}
+    100%{transform:translateY(-120vh) scale(1.6); opacity:0;}
+}
+
+/* ===== CONTENT ===== */
+.container{
+    max-width:1000px;
+    margin:auto;
+    padding:60px 30px;
+    animation:fadeIn 2s ease;
+}
+@keyframes fadeIn{
+    from{opacity:0; transform:translateY(30px);}
+    to{opacity:1; transform:translateY(0);}
+}
+
+/* ===== NEON NAME ===== */
+.neon-name{
+    font-size:3.8em;
+    text-align:center;
+    margin-bottom:30px;
+    color:#ffb6f2;
+    text-shadow:
+        0 0 5px #ffb6f2,
+        0 0 15px #ff4fd8,
+        0 0 30px #b86bff;
+    animation:neonPulse 2.5s infinite alternate;
+}
+@keyframes neonPulse{
+    from{opacity:0.8;}
+    to{opacity:1;}
+}
+
+h2{
+    margin-top:40px;
+    color:#ffd1ec;
+    text-align:center;
+}
+
+p{
+    margin-top:20px;
+    line-height:2;
+    font-size:1.1em;
+    text-align:justify;
+    color:#f5e9ff;
+}
+
+.btn{
+    display:block;
+    margin:60px auto;
+    padding:18px 55px;
+    font-size:1.3em;
+    background:linear-gradient(45deg,#ff4fd8,#b86bff);
+    border:none;
+    border-radius:50px;
+    color:white;
+    cursor:pointer;
+    box-shadow:0 0 35px rgba(255,105,180,0.9);
+    transition:0.3s;
+}
+.btn:hover{
+    transform:scale(1.08);
+}
+
+/* PAGE 2 */
+#page2{display:none;text-align:center;}
+
+iframe{
+    margin-top:40px;
+    border-radius:20px;
+    box-shadow:0 0 40px rgba(255,182,242,0.9);
+}
+</style>
+</head>
+
+<body>
+
+<script>
+/* Shooting stars generator */
+for(let i=0;i<18;i++){
+    let star=document.createElement("div");
+    star.className="shooting-star";
+    star.style.top=Math.random()*60+"vh";
+    star.style.left=(60+Math.random()*40)+"vw";
+    star.style.animationDelay=Math.random()*6+"s";
+    document.body.appendChild(star);
+}
+
+/* Floating hearts */
+for(let i=0;i<30;i++){
+    let heart=document.createElement("div");
+    heart.className="heart";
+    heart.innerHTML="❤";
+    heart.style.left=Math.random()*100+"vw";
+    heart.style.animationDuration=(6+Math.random()*6)+"s";
+    heart.style.fontSize=(14+Math.random()*22)+"px";
+    document.body.appendChild(heart);
+}
+</script>
+
+<div class="container" id="page1">
+<div class="neon-name">Gurneet 💖</div>
+
+<h2>ਤੇਰੀ ਖੂਬਸੂਰਤੀ</h2>
+<p>
+ਗੁਰਨੀਤ, ਤੇਰੀ ਖੂਬਸੂਰਤੀ ਸਿਰਫ਼ ਚਿਹਰੇ ਤੱਕ ਸੀਮਿਤ ਨਹੀਂ, ਇਹ ਤੇਰੇ ਦਿਲ ਅਤੇ ਤੇਰੀ ਰੂਹ ਵਿੱਚ ਵੱਸਦੀ ਹੈ। ਤੇਰੀ ਮੌਜੂਦਗੀ ਨਾਲ ਹਰ ਥਾਂ ਸੁਕੂਨ ਆ ਜਾਂਦਾ ਹੈ। ਤੂੰ ਜਿਵੇਂ ਹੱਸਦੀ ਹੈਂ, ਉਹ ਮੁਸਕਾਨ ਦਿਲ ਨੂੰ ਛੂਹ ਜਾਂਦੀ ਹੈ। ਤੇਰੀ ਸਾਦਗੀ ਵਿੱਚ ਵੀ ਇੱਕ ਅਲੱਗ ਹੀ ਨੂਰ ਹੈ, ਜੋ ਤੈਨੂੰ ਸਭ ਤੋਂ ਵੱਖਰਾ ਬਣਾਉਂਦਾ ਹੈ। ਤੂੰ ਬਿਨਾਂ ਕੋਸ਼ਿਸ਼ ਕੀਤੇ ਵੀ ਖੂਬਸੂਰਤ ਲੱਗਦੀ ਹੈਂ, ਕਿਉਂਕਿ ਤੇਰੀ ਖੂਬਸੂਰਤੀ ਸੱਚੀ ਹੈ।
+</p>
+
+<h2>ਤੇਰੀਆਂ ਅੱਖਾਂ</h2>
+<p>
+ਤੇਰੀਆਂ ਅੱਖਾਂ, ਗੁਰਨੀਤ, ਕਿਸੇ ਕਹਾਣੀ ਵਾਂਗ ਹਨ। ਉਹ ਬਿਨਾਂ ਕੁਝ ਕਹੇ ਸਭ ਕੁਝ ਬਿਆਨ ਕਰ ਦਿੰਦੀਆਂ ਹਨ। ਉਨ੍ਹਾਂ ਵਿੱਚ ਪਿਆਰ, ਸੱਚਾਈ ਅਤੇ ਨਰਮੀ ਹੈ। ਜਦੋਂ ਮੈਂ ਤੇਰੀਆਂ ਅੱਖਾਂ ਵਿੱਚ ਵੇਖਦਾ ਹਾਂ, ਮੈਨੂੰ ਆਪਣੇ ਆਪ ਨੂੰ ਸਮਝਿਆ ਹੋਇਆ ਮਹਿਸੂਸ ਹੁੰਦਾ ਹੈ। ਉਹ ਅੱਖਾਂ ਸਿਰਫ਼ ਸੁੰਦਰ ਨਹੀਂ, ਉਹ ਮੇਰਾ ਸਹਾਰਾ ਹਨ।
+</p>
+
+<h2>ਮੈਂ ਕਿੰਨਾ ਖੁਸ਼ਕਿਸਮਤ ਹਾਂ</h2>
+<p>
+ਮੈਂ ਬਹੁਤ ਖੁਸ਼ਕਿਸਮਤ ਹਾਂ ਕਿ ਤੂੰ ਮੇਰੀ ਜ਼ਿੰਦਗੀ ਵਿੱਚ ਹੈਂ। ਹਰ ਦਿਨ ਤੇਰੇ ਨਾਲ ਹੋਰ ਵੀ ਖੂਬਸੂਰਤ ਬਣ ਜਾਂਦਾ ਹੈ। ਤੂੰ ਮੇਰਾ ਸੁਕੂਨ ਹੈਂ, ਮੇਰੀ ਖੁਸ਼ੀ ਹੈਂ। ਤੇਰੇ ਨਾਲ ਹਰ ਮੁਸ਼ਕਲ ਆਸਾਨ ਲੱਗਦੀ ਹੈ। ਤੇਰਾ ਪਿਆਰ ਮੈਨੂੰ ਮਜ਼ਬੂਤ ਬਣਾਉਂਦਾ ਹੈ। ਮੈਂ ਹਰ ਰੋਜ਼ ਰੱਬ ਦਾ ਸ਼ੁਕਰ ਕਰਦਾ ਹਾਂ ਕਿ ਉਸਨੇ ਮੈਨੂੰ ਤੂੰ ਦਿੱਤੀ।
+</p>
+
+<button class="btn" onclick="yesClicked()">ਹਾਂ ❤️</button>
+</div>
+
+<div class="container" id="page2">
+<div class="neon-name">ਸਦਾ ਲਈ ਅਸੀਂ ✨</div>
+
+<p>
+ਤੇਰੀਆਂ ਅੱਖਾਂ ਦੀ ਚਮਕ, ਤੇਰੀ ਮੁਸਕਾਨ ਦੀ ਗਰਮੀ ਅਤੇ ਤੇਰਾ ਪਿਆਰ—ਇਹ ਸਭ ਮੇਰੀ ਜ਼ਿੰਦਗੀ ਦੀ ਸਭ ਤੋਂ ਵੱਡੀ ਦੌਲਤ ਹਨ। ਮੈਂ ਖੁਸ਼ਕਿਸਮਤ ਹਾਂ ਕਿ ਤੂੰ ਮੇਰੇ ਨਾਲ ਹੈਂ। ਤੂੰ ਮੇਰਾ ਅੱਜ ਵੀ ਹੈਂ ਅਤੇ ਮੇਰਾ ਕੱਲ੍ਹ ਵੀ।
+</p>
+
+<iframe width="560" height="315"
+src="https://www.youtube.com/embed/NMKJtkbtUmo?autoplay=1"
+allow="autoplay; encrypted-media" allowfullscreen></iframe>
+</div>
+
+<script>
+function yesClicked(){
+    document.getElementById("page1").style.display="none";
+    document.getElementById("page2").style.display="block";
+}
+</script>
+
+</body>
+</html>
